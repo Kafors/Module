@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.block {
+    margin-bottom: 30px;
+}
+
+input, button {
+    padding: 5px;
+    margin: 5px;
+}
+
+ul {
+    margin-top: 10px;
+}
